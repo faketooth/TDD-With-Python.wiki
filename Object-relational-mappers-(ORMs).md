@@ -49,7 +49,7 @@ library called a <em>database connector</em>, such as
 or <a href="https://pypi.python.org/pypi/MySQL-python/1.2.5">MySQL-python</a> (for
 MySQL). Take a look at the table below which shows how ORMs can work with
 different web frameworks and connectors and relational databases.</p>
-<p><img src="theme/img/orm-examples.png" width="100%" alt="Examples of how varying Python ORMs can work with different connectors and backends." class="technical-diagram"></p>
+<p><img src="http://www.fullstackpython.com/theme/img/orm-examples.png" width="100%" alt="Examples of how varying Python ORMs can work with different connectors and backends." class="technical-diagram"></p>
 <p>The above table shows for example that SQLAlchemy can work with varying
 web frameworks and database connectors. Developers can also use ORMs without
 a web framework, such as when creating a data analysis tool or a batch
